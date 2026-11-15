@@ -1,4 +1,5 @@
 """Gestionnaire de taches - PArtie 1 (Git hub / Git) .""" 
+## Ce programme permet de gerer des taches dans la console
 
 taches = []
 prochain_id = 1
